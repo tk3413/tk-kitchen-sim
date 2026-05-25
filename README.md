@@ -29,4 +29,37 @@ This is because I feel it necessary to delinate my own work and my own voice. I'
 
 ### Demos
 
+#### Milestone 2
+
 Coming soon!
+
+#### Milestone 1
+
+The application is able to build and run from my local terminal. There's not much to it yet. 
+
+```
+1> application:which_applications().
+[{kitchen_sim,"A concurrent Erlang kitchen simulation",
+              "0.1.0"},
+ {inets,"INETS  CXC 138 49","9.4"},
+ {ssl,"Erlang/OTP SSL application","11.3.1"},
+ {public_key,"Public key infrastructure","1.18.1"},
+ {asn1,"The Erlang ASN1 compiler version 5.4.1","5.4.1"},
+ {crypto,"CRYPTO","5.6"},
+ {stdlib,"ERTS  CXC 138 10","7.0.1"},
+ {kernel,"ERTS  CXC 138 10","10.3.1"}]
+```
+
+Using the `observer` built in, I'm able to visualize the application trees:
+
+![inital_app_tree](./runbooks/m1_screenshots/initial_app_tree.png)
+
+It's Erlang introspecting Erlang using Erlang...so we can see the kernel tree within the BEAM as well:
+
+![kernel_tree](./runbooks/m1_screenshots/kernel_tree.png)
+
+One day I'll dive deeper into all the components whose roles are not immediately discernable. 
+
+The line where `observer`'s capabilities ends is anything below the BEAM - we'll need to use other tools like `msacc` (microstate accounting) and `fprof`. 
+
+At this time, so little is happening that those tools are just showing idle. 

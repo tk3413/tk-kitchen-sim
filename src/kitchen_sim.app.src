@@ -1,0 +1,9 @@
+{application, kitchen_sim, [
+    {description, "A concurrent Erlang kitchen simulation"},
+    {vsn, "0.1.0"},
+    {registered, [kitchen_sim_sup, ticket_queue, stove_pool, worker_sup, customer_sup]},
+    {mod, {kitchen_sim_app, []}},
+    {applications, [kernel, stdlib]},
+    {env, []},
+    {modules, []}
+]}.
